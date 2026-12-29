@@ -1,47 +1,51 @@
-<<h1 align="center">Hi 👋, I'm Ashwitha Devulapally</h1>
+\<h1 align="center">Hi 👋, I'm Ashwitha Devulapally\</h1>
 
-<h3 align="center">Computer Science Engineering Undergraduate | Aspiring Software Engineer</h3>
+\<h3 align="center">Computer Science Engineering Undergraduate | Aspiring Software Engineer\</h3>
 
-<p align="center">
-  Passionate about problem-solving, software development, and building AI-powered applications.
-</p>
+\<p align="center">   Passionate about problem-solving, software development, and building AI-powered applications. \</p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 3rd Year B.Tech CSE Student at B.V. Raju Institute of Technology.
-- 💻 Interested in Software Development, AI/ML and Full-Stack Development.
-- 🌱 Currently strengthening my Data Structures and Algorithms skills using Java.
+- 🎓 Currently pursuing 3rd Year B.Tech in Computer Science and Engineering at B.V. Raju Institute of Technology.
+- 💻 Interested in Software Development, AI/ML, and Full-Stack Development.
+- 🌱 Strengthening my Data Structures and Algorithms skills using Java.
 - 🚀 Building projects that solve real-world problems.
-- 🎯 Working towards software engineering internships and placement opportunities.
+- 🎯 Actively preparing for software engineering internships and placement opportunities.
 
 ### 🛠️ Technical Skills
 
 **Programming Languages**
+
 - Java
 - Python
 - JavaScript
 - SQL
 
 **Web Development**
-- HTML, CSS, JavaScript
+
+- HTML
+- CSS
 - React.js
 - Next.js
 - TypeScript
 - Tailwind CSS
 
 **Backend & Databases**
+
 - FastAPI
 - MySQL
 - Supabase
 
-**Tools**
+**Tools & Platforms**
+
 - Git
 - GitHub
 - VS Code
 
 **Core Concepts**
+
 - Data Structures and Algorithms
 - Object-Oriented Programming
 - DBMS
@@ -51,13 +55,16 @@
 
 ### 🚀 Featured Projects
 
-**1. FEYNMAN – Vernacular Concept Coach**
-- AI-powered learning platform for regional-language students.
-- Supports Telugu, Hindi and English learning.
-- Uses AI-powered explanations and Socratic learning.
-- Tech Stack: Next.js, TypeScript, Tailwind CSS, FastAPI and Gemini.
+**FEYNMAN – Vernacular Concept Coach**
 
-🔗 [View Project](https://github.com/24211a05d3-wq/FEYNMAN)
+- AI-powered learning platform designed for regional-language students.
+- Supports Telugu, Hindi, and English.
+- Provides AI-powered explanations and Socratic learning.
+- Bridges regional-language understanding with English exam preparation.
+
+**Tech Stack:** Next.js, TypeScript, Tailwind CSS, FastAPI, Gemini.
+
+🔗 [View FEYNMAN Project](https://github.com/24211a05d3-wq/FEYNMAN)
 
 ### 📚 Currently Learning
 
@@ -78,6 +85,6 @@
 
 ---
 
-<p align="center">
-  <i>Learning consistently, building projects, and improving every day! 🚀</i>
-</p>!--
+\<p align="center">
+&#x20; \<i>Learning consistently, building projects, and improving every day! 🚀\</i>
+\</p>
